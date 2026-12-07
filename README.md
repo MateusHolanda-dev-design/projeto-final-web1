@@ -12,7 +12,7 @@ Aplicação web interativa desenvolvida com HTML, CSS e JavaScript puros para si
 | Mateus Holanda Matos | [@MateusHolanda-dev-design](https://github.com/MateusHolanda-dev-design) | Planejamento e integração, Estilização CSS com Flexbox (`style.css`) e documentação (`DRI.md`, `planejamento-js.md`) |
 | Sócrates Costa Marques dos Santos | [@socratesmarques](https://github.com/socratesmarques) | Estrutura HTML (`index.html`), lógica em JavaScript (`script.js`) e relatório de testes (`relatorio-testes.md`) |
 
-## Estrutura do Repositório do Dia 03/12
+## Estrutura do Repositório do Dia 07/12
 ```text
 /
 ├── README.md
@@ -24,3 +24,4 @@ Aplicação web interativa desenvolvida com HTML, CSS e JavaScript puros para si
     ├── DRI.md
     ├── planejamento-js.md
     └── relatorio-testes.md
+    └── wireframe.png
