@@ -5,7 +5,7 @@
 * **Nome da aplicação:** CineMaranguape
 * **Contexto escolhido:** Simulação de seleção e reserva de assentos em uma sala de cinema
 * **Data de criação:** 04/12/2026
-* **Data da última atualização:** 04/12/2026
+* **Data da última atualização:** 07/12/2026
 
 | Nome do integrante | Usuário do GitHub | Responsabilidade principal |
 | :--- | :--- | :--- |
@@ -48,9 +48,11 @@ Na interface, o usuário poderá visualizar a disposição das fileiras em rela�
 | Como o usuário identificará os estados dos lugares? | Por meio de cores distintas aplicadas a cada estado (disponível, selecionado e ocupado) acompanhadas de uma legenda visual explicativa na tela. |
 | Quais informações serão apresentadas na página? | Nome do cinema, dados da sessão, representação da tela, mapa de poltronas, legenda de status, resumo da seleção (assentos escolhidos, quantidade e valor total), botões de ação e mensagens de retorno ao usuário. |
 | Qual será o valor do ingresso na simulação? | Valor fixo unitário de R$ 20,00 por assento selecionado. |
+| Como será o layout geral da página? | Layout em duas colunas (definido no wireframe): mapa de assentos e legenda à esquerda, e painel lateral com resumo da reserva, botões e mensagens à direita. |
 
 ## 6. Histórico de alterações
 
 | Data | Alteração realizada | Motivo |
 | :--- | :--- | :--- |
 | 04/12/2026 | Criação da versão inicial do DRI | Definição do escopo do cinema, requisitos iniciais e decisões de projeto da equipe. |
+| 07/12/2026 | Definição do layout em duas colunas após elaboração do wireframe (`docs/wireframe.png`) | Alinhar o DRI à organização visual definida para a interface da aplicação. |
