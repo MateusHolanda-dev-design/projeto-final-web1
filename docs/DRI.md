@@ -56,3 +56,4 @@ Na interface, o usuário poderá visualizar a disposição das fileiras em rela�
 | :--- | :--- | :--- |
 | 04/12/2026 | Criação da versão inicial do DRI | Definição do escopo do cinema, requisitos iniciais e decisões de projeto da equipe. |
 | 07/12/2026 | Definição do layout em duas colunas após elaboração do wireframe (`docs/wireframe.png`) | Alinhar o DRI à organização visual definida para a interface da aplicação. |
+| 08/12/2026 | Implementação da estrutura semântica em HTML (`index.html`) e estilização responsiva com Flexbox (`style.css`) |
