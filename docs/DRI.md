@@ -9,8 +9,8 @@
 
 | Nome do integrante | Usuário do GitHub | Responsabilidade principal |
 | :--- | :--- | :--- |
-| Mateus Holanda Matos | [MateusHolanda-dev-design]((https://github.com/MateusHolanda-dev-design)) | Planejamento e integração, Estilização CSS com Flexbox (`style.css`) e documentação (`DRI.md`, `planejamento-js.md`) |
-| Sócrates Costa Marques dos Santos | [socratesmarques]((https://github.com/socratesmarques)) | estrutura HTML (`index.html`), lógica em JavaScript (`script.js`) e relatório de testes (`relatorio-testes.md`) |
+| Mateus Holanda Matos | [MateusHolanda-dev-design](https://github.com/MateusHolanda-dev-design) | Planejamento e integração, Estilização CSS com Flexbox (`style.css`) e documentação (`DRI.md`, `planejamento-js.md`) |
+| Sócrates Costa Marques dos Santos | [socratesmarques](https://github.com/socratesmarques) | estrutura HTML (`index.html`), lógica em JavaScript (`script.js`) e relatório de testes (`relatorio-testes.md`) |
 
 ## 2. Descrição da aplicação
 
