@@ -5,7 +5,7 @@
 * **Nome da aplicação:** CineMaranguape
 * **Contexto escolhido:** Simulação de seleção e reserva de assentos em uma sala de cinema
 * **Data de criação:** 04/12/2026
-* **Data da última atualização:** 07/12/2026
+* **Data da última atualização:** 13/12/2026
 
 | Nome do integrante | Usuário do GitHub | Responsabilidade principal |
 | :--- | :--- | :--- |
@@ -54,12 +54,9 @@ Na interface, o usuário poderá visualizar a disposição das fileiras em rela�
 
 | Data | Alteração realizada | Motivo |
 | :--- | :--- | :--- |
-## 6. Histórico de alterações
-
-| Data | Alteração realizada | Motivo |
-| :--- | :--- | :--- |
 | 04/12/2026 | Criação da versão inicial do DRI | Definição do escopo do cinema, requisitos iniciais e decisões de projeto da equipe. |
 | 07/12/2026 | Definição do layout em duas colunas após elaboração do wireframe (`docs/wireframe.png`) | Alinhar o DRI à organização visual definida para a interface da aplicação. |
 | 08/12/2026 | Implementação da estrutura semântica em HTML (`index.html`) e estilização responsiva com Flexbox (`style.css`) | Construir a interface da sala com 40 assentos (incluindo `C5` e `D3` ocupados) e o painel de resumo antes da etapa de JavaScript. |
 | 09/12/2026 | Elaboração do planejamento lógico da aplicação (`docs/planejamento-js.md`) | Mapear elementos do DOM, eventos e funções antes da implementação do `script.js`. |
 | 10/12/2026 | Implementação da lógica JavaScript (`script.js`) | Permitir a seleção e desmarcação de assentos, atualização do resumo, cálculo do valor total, limpeza da seleção e confirmação da reserva. |
+| 13/12/2026 | Validação de RF01 a RF07 no Chromium e registro dos resultados no [relatório de testes](relatorio-testes.md). | Conferir o mapa, o resumo e a reserva em duas larguras de tela, inclusive com seleção vazia e lotação máxima. |
