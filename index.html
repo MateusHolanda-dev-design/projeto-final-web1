@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Simulação de seleção e reserva de assentos do CineMaranguape.">
+  <meta name="description" content="Seleção e reserva de assentos do CineMaranguape.">
   <title>CineMaranguape | Reserva de assentos</title>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
@@ -11,13 +11,12 @@
 <body>
   <header class="cabecalho">
     <h1>CineMaranguape</h1>
-    <p>Escolha seu lugar para a próxima sessão.</p>
   </header>
 
   <main class="container">
     <section class="sessao" aria-labelledby="titulo-sessao">
       <h2 id="titulo-sessao">Sessão de cinema</h2>
-      <p>Sala 1 · Sessão demonstrativa · Ingresso: R$ 20,00</p>
+      <p>Sala 1 · Sessão · Ingresso: R$ 20,00</p>
     </section>
 
     <div class="layout-reserva">
@@ -26,7 +25,6 @@
         <h2 id="titulo-mapa">Mapa de assentos</h2>
         <p id="instrucao-mapa">Selecione os lugares disponíveis. Clique novamente para desmarcar.</p>
 
-        <!-- Estados dos assentos: disponivel, selecionado e ocupado. -->
         <div id="mapa-assentos" class="mapa-assentos" role="group" aria-labelledby="titulo-mapa" aria-describedby="instrucao-mapa">
           <div class="fileira" role="group" aria-label="Fileira A">
             <span class="letra-fileira" aria-hidden="true">A</span>
@@ -123,8 +121,7 @@
   </main>
 
   <footer class="rodape">
-    <p>CineMaranguape — Projeto final de Desenvolvimento Web I · IFCE Campus Maranguape · 2026</p>
-    <p>Simulação acadêmica. Nenhuma compra ou reserva real é realizada.</p>
+    <p>CineMaranguape — Projeto final de Desenvolvimento Web I </p>
   </footer>
 </body>
 </html>
